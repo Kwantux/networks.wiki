@@ -2,7 +2,7 @@
 
 * ## Installation
 
-* ## Starting Guide
+* ## [Starting Guide](https://github.com/Quantum625/autosort/wiki/Starting-Guide)
 
 * ## Commands
 
