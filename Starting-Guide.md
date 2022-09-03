@@ -1,10 +1,10 @@
 # Starting Guide
 
 To create an automatic sorting system or sorting network you need to do
-<br />`/as create <network name>`
+<br />`/net create <network name>`
 
 After doing this you can add all your chests with
-<br />`/as chest <type> <position>`
+<br />`/net chest <type> <position>`
 
 There are 3 Types of chests:
 * Input chests - Items in these chests will automatically get transferred into the other chests
