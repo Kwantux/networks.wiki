@@ -1,4 +1,4 @@
-# Welcome to the Autosort wiki!
+# Welcome to the Networks wiki!
 
 * ## [Installation](https://github.com/Quantum625/autosort/wiki/Installation)
 
