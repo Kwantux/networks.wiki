@@ -4,8 +4,8 @@
 
 * ## [Starting Guide](https://github.com/Quantum625/autosort/wiki/Starting-Guide)
 
-* ## Commands
+* ## [Commands]()
 
-* ## Networks
+* ## [Networks]()
 
 
