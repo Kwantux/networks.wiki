@@ -6,6 +6,6 @@
 
 * ## [Commands](https://github.com/Quantum625/networks/wiki/Commands)
 
-* ## [Networks]()
+* ## [Configs](https://github.com/Quantum625/networks/wiki/Configs)
 
 
