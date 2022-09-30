@@ -8,4 +8,4 @@
 
 * ## [Configs](https://github.com/Quantum625/networks/wiki/Configs)
 
-
+* ## [Supported Plugins](https://github.com/Quantum625/networks/wiki/Supported-Plugins)
