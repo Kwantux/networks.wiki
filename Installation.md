@@ -2,7 +2,7 @@
 
 
 
-<a href="https://github.com/Schwerthecht/autosort/release/stable/Autosort-1.0.0.jar">Download the newest version of the plugin</a>
+[Download the newest version of the plugin]([Download the newest version of the plugin](https://github.com/Quantum625/networks/releases/tag/v1.0.0))
 
 Put it in your plugins folder inside your server files.
 
