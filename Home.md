@@ -6,6 +6,8 @@
 
 * ## [Commands](https://github.com/Quantum625/networks/wiki/Commands)
 
+* ## [Admin Features](https://github.com/Quantum625/autosort/wiki/Admin-Features)
+
 * ## [Configs](https://github.com/Quantum625/networks/wiki/Configs)
 
 * ## [Supported Plugins](https://github.com/Quantum625/networks/wiki/Supported-Plugins)
