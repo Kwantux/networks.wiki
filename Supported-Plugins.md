@@ -15,4 +15,4 @@ Plugins that are tested:
 * Grief Prevention
 * LockettePro
 
-_But as described above, any plugin that blocks opening the chests is compatible
+_But as described above, any plugin that blocks opening the chests is compatible_
