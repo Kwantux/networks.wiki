@@ -2,7 +2,7 @@
 
 
 
-[Download the newest version of the plugin]([Download the newest version of the plugin](https://github.com/Quantum625/networks/releases/tag/v1.0.0))
+[Download the newest version of the plugin](https://github.com/Quantum625/networks/releases/tag/v1.0.0)
 
 Put it in your plugins folder inside your server files.
 
