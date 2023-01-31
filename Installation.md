@@ -1,8 +1,6 @@
-## Please note, that this plugin is not finished yet and the first release will come out later!
 
 
-
-[Download the newest version of the plugin](https://github.com/Quantum625/networks/releases/tag/v1.0.0)
+[Download the newest version of the plugin](https://modrinth.com/plugin/networks)
 
 Put it in your plugins folder inside your server files.
 
