@@ -1,25 +1,71 @@
-# Commands
+# Player Commands:
+ 
 
-The base command for this plugin is `/network` or `/net`
+### /networks
+Show the help menu
 
-Type just `/net` for a list of commands
+ 
 
-## Player Commands
+### /net list
+Lists all networks, you have access to
 
-* **create [name]** - Let's you create a new network
-* **delete [name]** - Delete a network, for this you need to be network owner or have the `networks.admin.foreign` permission <br/><br/>
-* **select [name]** - Select a network, again you need to be network owner or have admin the permission. This command is needed for all other network actions <br/><br/>
-* **info** - Shows you some information about the selected network <br/><br/>
-* **list** - Lists all of your networks
-* **listall** - Lists all networks on the server <br/><br/>
-* **component** - Base command for all component related actions
-  * **add [type]** - Let's you add a component to your selected network
-  * **edit** - Coming soon
-  * **remove** - Coming soon
+ 
 
-<br/>
+### /net create \<name\>
+Create a network with a specified name
 
-## Admin Commands
 
-* **data [save/reload]** - Allows you to save or reload the network and config files (Not the language files!)
-* **sort** - Manually sort a selected network
+
+### /net rename \<oldname\> \<newname\>
+Rename a network
+
+ 
+
+### /net delete \<name\>
+Delete the network with a specified name
+
+(Requires being network owner or having OP perms)
+
+ 
+
+### /net select \<name\>
+Select a network for further editing
+
+(Requires being network user or having OP perms)
+
+ 
+
+ 
+
+### /net user add \<player\>
+Give a player access to edit components of your network
+
+(Requires being network owner or having OP perms)
+
+ 
+
+### /net user remove \<player\>
+Revoke a player's access to your network
+
+(Requires being network owner or having OP perms)
+
+ 
+
+### /net owner \<name\>
+Transfer the ownership of the network to another player
+
+(Requires being network owner or having OP perms)
+
+ 
+
+### /net items
+Lists all items in your network
+
+ 
+
+ 
+
+### /net merge \<network1\> \<network2\>
+Merge 2 different networks to one.
+All components from network2 will be transferred to network1 and the final network will have the higher upgrade tier from the two.
+(Requires being owner of both networks or having OP perms)
