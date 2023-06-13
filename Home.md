@@ -1,16 +1,20 @@
-# Welcome to the Networks wiki!
+# Welcome to the Networks Plugin Wiki!
 
-### Importaint Note:
-This wiki may not be up to date anymore!
+This is a minecraft plugin for Paper and its forks, that allows you to easily create automatic storage systems.
+It works by crafting network components with vanilla friendly recipes and placing them down.
 
-* ## [Installation](https://github.com/Quantum625/autosort/wiki/Installation)
+There are input, sorting and misc chests.
 
-* ## [Starting Guide](https://github.com/Quantum625/autosort/wiki/Starting-Guide)
+Items put in the Input Containers will automatically be sorted into their respective Sorting Containers or Misc Containers, if there are no fitting Sorting Containers.
 
-* ## [Commands](https://github.com/Quantum625/networks/wiki/Commands)
+ 
 
-* ## [Admin Features](https://github.com/Quantum625/autosort/wiki/Admin-Features)
+[An Installation tutorial can be seen here](http://localhost/tutorial)
 
-* ## [Configs](https://github.com/Quantum625/networks/wiki/Configs)
+[A usage tutorial can be seen here](http://localhost/basics)
 
-* ## [Supported Plugins](https://github.com/Quantum625/networks/wiki/Supported-Plugins)
+TODO: Showcase video of the plugin
+
+ 
+
+If you have any questions about this plugin, want to suggest a feature or just want to talk, consider [joining the discord!](https://discord.gg/wQXKdtVPMd)
