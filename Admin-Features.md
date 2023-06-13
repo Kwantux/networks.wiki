@@ -1,9 +1,32 @@
-## Admin commands
+# Admin Commands:
+ 
 
-* `/net data save` - Save the data of all networks
-* `/net data reload` - Reload the data of all networks & the config.yml (Does not reload the language files!)<br />
-Warning: All unsaved data will be lost when using this command
+### /net list \<player\>
+Lists all networks from a given player
 
-* `/net listall` - List all storage networks
 
-* `/net sort` - Manually sort a storage network
+
+### /net listall
+Lists all networks from all players
+
+ 
+
+### /net data reload
+Reloads the config files
+
+(Does NOT work for language files!)
+
+ 
+
+### /net data save
+Save all networks instantly
+
+ 
+
+### /net items
+Get a list of all items inside a network
+
+ 
+
+### /net view
+Open a visual UI with all items of the network
