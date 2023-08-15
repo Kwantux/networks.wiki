@@ -9,9 +9,9 @@ Items put in the Input Containers will automatically be sorted into their respec
 
  
 
-[An Installation tutorial can be seen here](https://github.com/Quantum625/networks/wiki/)
+[An Installation tutorial can be seen here](https://github.com/Quantum625/networks/wiki/Installation)
 
-[A usage tutorial can be seen here](https://github.com/Quantum625/networks/wiki/)
+[A usage tutorial can be seen here](https://github.com/Quantum625/networks/wiki/Starting-Guide)
 
 
 TODO: Showcase video of the plugin
